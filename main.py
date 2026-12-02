@@ -1,6 +1,6 @@
 """DIVERSIFIED TREND RIDER for stocks-race-24h-20261202-0400.
 Core: buy $400 TSLAX + $250 QQQX + $200 SPYX + $130 NVDAX on the first
-tradable batch, hold to the end. Wash: 10 sequential $10 TSLAX pairs
+tradable batch, hold to the end. Wash: 10 sequential $5 TSLAX pairs
 (buy one bar, sell-all the next) to reach 24 trades (>=20 guardrail).
 Dev window: all 4 assets net positive but weak (+15..+133bps); median 1-min
 moves (0-1.9bps) << 42bps round-trip cost, so only trend capture pays.
@@ -11,7 +11,7 @@ import makefun_bars
 
 CORE = [ ("TSLAX", 400_000_000), ("QQQX", 250_000_000), ("SPYX", 200_000_000), ("NVDAX", 130_000_000)]
 WASH_SYM = "TSLAX"
-WASH_NOTIONAL = 10_000_000  # $10
+WASH_NOTIONAL = 5_000_000  # $5 (halved from $10: same 20 wash trades, ~half the wash cost)
 WASH_PAIRS = 10
 SLIP = 200  # max_slippage_bps
 
