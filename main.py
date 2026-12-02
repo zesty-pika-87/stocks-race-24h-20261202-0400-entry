@@ -9,7 +9,7 @@ import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor"))
 import makefun_bars
 
-CORE = [("TSLAX", 400_000_000), ("QQQX", 250_000_000), ("SPYX", 200_000_000), ("NVDAX", 130_000_000)]
+CORE = [ ("TSLAX", 400_000_000), ("QQQX", 250_000_000), ("SPYX", 200_000_000), ("NVDAX", 130_000_000)]
 WASH_SYM = "TSLAX"
 WASH_NOTIONAL = 10_000_000  # $10
 WASH_PAIRS = 10
